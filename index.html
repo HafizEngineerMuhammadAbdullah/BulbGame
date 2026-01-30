@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyBulbGame</title>
+</head>
+<body>
+    <img src="./offBulb.jpg" alt="light-Bulb" onmouseover="this.src='./onBulb.jpg'" onmouseout="this.src='./offBulb.jpg'" width="300px;" height="300px;">
+    <button onclick="changeImg('./onBulb.jpg')">On!</button>
+    <button onclick="changeImg('./offBulb.jpg')">Off!</button>
+    <script>
+        let img = document.getElementsByTagName("img");
+        const changeImg = (image) => {
+           img[0].src = image;
+        }
+    </script>
+</body>
+</html>
